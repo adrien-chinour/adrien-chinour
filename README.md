@@ -1,6 +1,6 @@
 # Adrien Chinour
 
-Web architect · Bordeaux, France
+Développeur web à Bordeaux
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="stats-dark.svg">
